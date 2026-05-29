@@ -293,18 +293,18 @@ export default function Home() {
         transition={{ duration: 0.9 }}
         className="min-h-[80vh] flex flex-col justify-center items-center text-center px-4 md:px-6 py-10"
       >
-        <p className="text-gray-300 tracking-[0.45em] uppercase text-xs mb-6">
-          UI/UX & Graphic Designer Portfolio
+        <p className="text-gray-300 tracking-[0.65em] uppercase text-xs mb-5">
+          UI/UX & Graphic Designer
         </p>
 
-        <h1 className="text-4xl md:text-7xl font-semibold bg-gradient-to-r from-white via-blue-100 to-blue-400 bg-clip-text text-transparent">
+        <h1 className="text-4xl md:text-8xl font-semibold bg-gradient-to-r from-white via-blue-100 to-blue-400 bg-clip-text text-transparent">
           Jeremiah Kesen
         </h1>
 
         <p className="text-gray-300 mt-6 max-w-md md:max-w-2xl leading-relaxed whitespace-pre-line">
-          In UI/UX design, I focus on usability, accessibility, and seamless user flows—ensuring that every interaction feels natural and efficient guiding users effortlessly from entry point to task completion.
-
-          In graphic design, I create bold, clear, and impactful visuals that communicate ideas effectively. Whether it’s branding, marketing materials, or digital assets.
+          In UI/UX design, I build clean, functional, and modern digital experiences across mobile and web platforms.
+        
+           In graphic design, I create bold, clear, and impactful visuals that communicate ideas effectively. Whether it’s branding, marketing materials, or digital assets.
         </p>
 
         <div className="flex gap-4 mt-10 flex-wrap justify-center">
