@@ -293,11 +293,11 @@ export default function Home() {
         transition={{ duration: 0.9 }}
         className="min-h-[80vh] flex flex-col justify-center items-center text-center px-4 md:px-6 py-10"
       >
-        <p className="text-gray-300 tracking-[0.65em] uppercase text-xs mb-5">
+        <p className="text-gray-300 tracking-[0.50em] uppercase text-xs mb-5">
           UI/UX & Graphic Designer
         </p>
 
-        <h1 className="text-4xl md:text-8xl font-semibold bg-gradient-to-r from-white via-blue-100 to-blue-400 bg-clip-text text-transparent">
+        <h1 className="text-6xl md:text-9xl font-semibold bg-gradient-to-r from-white via-blue-100 to-blue-400 bg-clip-text text-transparent">
           Jeremiah Kesen
         </h1>
 
@@ -348,21 +348,21 @@ export default function Home() {
           rel="noopener noreferrer"
           className="text-gray-300 hover:text-green-400 transition block text-base md:text-lg"
         >
-          WhatsApp: +254 740 144 496
+          WhatsApp: +254 740 144 496 (click to chat)
         </a>
 
         <a
           href="tel:+254797863334"
           className="text-gray-300 hover:text-blue-400 transition block mt-3 text-base md:text-lg"
         >
-          Call: +254 797 863 334
+          Call: +254 797 863 334 (click to call)
         </a>
 
         <a
           href="mailto:jeremiahkesen3@gmail.com"
           className="text-gray-300 hover:text-purple-400 transition block mt-3 text-base md:text-lg"
         >
-          Email: jeremiahkesen3@gmail.com
+          Email: jeremiahkesen3@gmail.com (click to email)
         </a>
       </motion.section>
 
